@@ -1,0 +1,4 @@
+LAST-UPDATED: 27.11.2026
+STATUS: Operational
+Roblox Version-2.748.1527 (Latest)
+Nectar version- 1.0.0
